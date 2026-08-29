@@ -11,7 +11,7 @@ namespace ProductCatalogApplication.Controllers
     {
         // GET: Product
         /// <summary>
-        /// Product List View 
+        /// Product List View   
         /// </summary>
         /// <returns></returns>
         public ActionResult Index()
